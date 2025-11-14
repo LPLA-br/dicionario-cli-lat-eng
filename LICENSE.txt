@@ -1,0 +1,3 @@
+The 3-clause BSD License
+2025 LPLA-br
+Read at: https://opensource.org/license/bsd-3-clause
